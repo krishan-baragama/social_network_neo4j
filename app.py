@@ -132,3 +132,5 @@ class Database:
                 RETURN elementId(followee) AS id, followee.username AS username, followee.name AS name
             """, user_id=user_id)
             return [{'id': record["id"], 'username': record["username"], 'name': record["name"]} for record in result]
+        
+        
